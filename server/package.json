@@ -1,0 +1,13 @@
+{
+  "name": "career-track-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Express skeleton for CareerTrack (no AI calls yet)",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
