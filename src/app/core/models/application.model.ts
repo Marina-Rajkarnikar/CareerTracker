@@ -24,6 +24,13 @@ export interface JobApplication {
 
 export type JobApplicationInput = Omit<JobApplication, 'id' | 'createdAt'>;
 
+export interface ExtractedFields {
+  company: string;
+  position: string;
+  location: string;
+  notes: string;
+}
+
 export function isJobApplication(value: unknown): value is JobApplication {
   if (typeof value !== 'object' || value === null) return false;
   const v = value as Record<string, unknown>;
