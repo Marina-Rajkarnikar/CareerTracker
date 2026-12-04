@@ -6,6 +6,35 @@
 </section>
 
 <form class="card form" [formGroup]="form" (ngSubmit)="save()" novalidate>
+  @if (!isEdit) {
+    <section class="card autofill">
+      <h2 class="autofill__title">Autofill from job description</h2>
+      <textarea
+        id="autofillText"
+        class="input"
+        rows="5"
+        placeholder="Paste the job posting here..."
+        aria-label="Paste job description to autofill"
+        [value]="autofillText()"
+        (input)="autofillText.set($any($event.target).value)"
+      ></textarea>
+      @if (autofillError(); as err) {
+        <p class="field__error">{{ err }}</p>
+      }
+      <div class="autofill__actions">
+        <button
+          type="button"
+          class="btn btn--ghost"
+          (click)="autofill()"
+          [disabled]="autofillLoading() || autofillText().trim() === ''"
+        >
+          <ion-icon name="sparkles-outline"></ion-icon>
+          {{ autofillLoading() ? 'Reading job description...' : 'Autofill' }}
+        </button>
+      </div>
+    </section>
+  }
+
   <div class="form__grid">
     <div class="field">
       <label for="company">Company *</label>

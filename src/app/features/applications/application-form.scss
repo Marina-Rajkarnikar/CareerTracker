@@ -3,6 +3,23 @@
   max-width: 760px;
 }
 
+.autofill {
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.autofill__title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.autofill__actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.6rem;
+}
+
 .form__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

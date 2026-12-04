@@ -10,7 +10,8 @@ import {
   gridOutline,
   listOutline,
   chevronDownOutline,
-  chevronUpOutline
+  chevronUpOutline,
+  sparklesOutline
 } from 'ionicons/icons';
 import { appConfig } from './app/app.config';
 import { App } from './app/app';
@@ -25,7 +26,8 @@ addIcons({
   gridOutline,
   listOutline,
   chevronDownOutline,
-  chevronUpOutline
+  chevronUpOutline,
+  sparklesOutline
 });
 
 bootstrapApplication(App, appConfig)
